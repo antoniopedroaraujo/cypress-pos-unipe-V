@@ -1,0 +1,23 @@
+{
+  "name": "cypress-pos-unipe-v",
+  "version": "1.0.0",
+  "description": "Projeto de Testes - Pos Unipe",
+  "homepage": "https://github.com/faellima/cypress-pos-unipe-V#readme",
+  "bugs": {
+    "url": "https://github.com/faellima/cypress-pos-unipe-V/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faellima/cypress-pos-unipe-V.git"
+  },
+  "license": "MIT",
+  "author": "Rafael Ramos",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run"
+  },
+  "dependencies": {
+    "cypress": "^16.4.0"
+  }
+}
