@@ -24,7 +24,7 @@
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
 
-import ticketsPage from "../pages/Tickets/TicketsPage"
+/*import ticketsPage from "../pages/Tickets/TicketsPage"
 
 Cypress.Commands.add("fillMandatoryFields", () => {
     cy.fixture("user.json").then((user) => {
@@ -35,7 +35,7 @@ Cypress.Commands.add("fillMandatoryFields", () => {
 
     ticketsPage.Agree.check();
     ticketsPage.SubmitButton.click();
-})
+})*/
 
 
 Cypress.Commands.add("openSignup", () => {
