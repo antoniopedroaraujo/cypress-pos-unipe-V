@@ -15,7 +15,10 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "cypress run"
+    "test": "cypress run",
+    "test:api": "cypress run --spec \"cypress/e2e/backend.spec.cy.js\"",
+    "test:e2e": "cypress run --spec \"cypress/e2e/tickets.spec.cy.js\"",
+    "test:open": "cypress open"
   },
   "dependencies": {
     "cypress": "^16.4.0"
